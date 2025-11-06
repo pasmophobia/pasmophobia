@@ -8,8 +8,6 @@ Core developer of the **[Koudaisai Portal](https://portal.koudaisai.jp)**, the u
 
 I focus on building small, fast, and maintainable web applications.
 
----
-
 ## 🔧 **Services**
 - Small web applications and internal tools
 - Cloudflare Workers APIs (D1 / KV / R2)
@@ -18,16 +16,12 @@ I focus on building small, fast, and maintainable web applications.
 - Front-end features (Astro / Next.js)
 - Infrastructure setup (DNS, CI/CD, Cloudflare)
 
----
-
 ## 🛠️ **Tech Stack**
 - Cloudflare Workers / D1 / KV / R2
 - TypeScript / JavaScript
 - Astro / Next.js
 - Rust (API)
 - SQL
-
----
 
 ## 🚀 **Projects**
 - **Koudaisai Portal**  
@@ -41,8 +35,6 @@ I focus on building small, fast, and maintainable web applications.
 - **Jomon**
   Accounting and expense management system used inside traP.  
   https://github.com/traPtitech/Jomon
-
----
 
 ## 📫 **Contact**
 - GitHub: https://github.com/pasmophobia
